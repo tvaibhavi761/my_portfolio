@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaibhavi Tiwari | Computer Science &amp; Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Vaibhavi Tiwari, Computer Science & Engineering student at Galgotias University interested in Software Development and Cybersecurity."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Vaibhavi Tiwari Home">
+        <span class="brand-mark">VT</span>
+        <span class="brand-text">Vaibhavi Tiwari</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#interests" class="nav-link">Interests</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>B.Tech CSE Student &bull; Galgotias University</span>
+        </div>
+
+        <h1>
+          Hi, I'm <span class="gradient-text">Vaibhavi Tiwari</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Computer Science &amp; Engineering Student focused on
+          <strong>Software Development</strong> and <strong>Cybersecurity</strong>.
+        </p>
+
+        <p class="hero-description">
+          Building a strong foundation in C, C++, and Java while developing analytical
+          problem-solving skills and exploring secure, innovative software solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <span>Get in Touch</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14m-7-7 7 7-7 7"></path>
+            </svg>
+          </a>
+          <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-copy="tvaibhavi761@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy Email</span>
+          </button>
+        </div>
+
+        <div class="hero-meta">
+          <a href="mailto:tvaibhavi761@gmail.com" class="meta-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>tvaibhavi761@gmail.com</span>
+          </a>
+          <a href="tel:9235487371" class="meta-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>9235487371</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-card">
+          <div class="portrait-frame">
+            <img
+              src="photo.jpeg"
+              alt="Portrait of Vaibhavi Tiwari"
+              class="portrait-img"
+            />
+          </div>
+          <div class="portrait-footer">
+            <div>
+              <p class="portrait-name">Vaibhavi Tiwari</p>
+              <p class="portrait-role">B.Tech CSE &bull; Galgotias University</p>
+            </div>
+            <div class="tech-badges" aria-label="Core languages">
+              <span>C</span>
+              <span>C++</span>
+              <span>Java</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Career Objective -->
+    <section class="section container" id="about">
+      <div class="section-header reveal">
+        <span class="section-kicker">01 / Profile</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <h3>Professional Summary</h3>
+          <p>
+            Motivated and enthusiastic Computer Science Engineering student at Galgotias University
+            with a strong interest in Software Development and Cybersecurity. Currently developing
+            technical skills in C, C++, and Java, with a passion for learning new technologies and
+            solving problems. Eager to gain practical experience, enhance technical expertise, and
+            contribute to innovative software solutions.
+          </p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon card-icon-accent" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="6"></circle>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+          </div>
+          <h3>Career Objective</h3>
+          <p>
+            To build a successful career in the field of Computer Science by applying my technical
+            knowledge, continuously learning emerging technologies, and developing innovative
+            solutions. I aim to contribute to an organization while growing as a skilled Software
+            Developer and exploring opportunities in Cybersecurity.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section container" id="education">
+      <div class="section-header reveal">
+        <span class="section-kicker">02 / Academics</span>
+        <h2>Education</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <span class="timeline-badge timeline-badge-active">Currently Pursuing</span>
+              <span class="timeline-school">Galgotias University</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech) &ndash; Computer Science &amp; Engineering</h3>
+            <p>
+              Developing core competencies in programming, software fundamentals, and analytical
+              problem-solving with a focus on software development and cybersecurity.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <span class="timeline-badge">Score: 89.5%</span>
+              <span class="timeline-school">City Montessori School</span>
+            </div>
+            <h3>Class XII &ndash; Senior Secondary Education</h3>
+            <p>Completed Senior Secondary Education with an academic score of 89.5%.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <span class="timeline-badge">Score: 87.5%</span>
+              <span class="timeline-school">City Montessori School</span>
+            </div>
+            <h3>Class X &ndash; Secondary Education</h3>
+            <p>Completed Secondary Education with an academic score of 87.5%.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Key Strengths -->
+    <section class="section container" id="skills">
+      <div class="section-header reveal">
+        <span class="section-kicker">03 / Capabilities</span>
+        <h2>Technical Skills &amp; Strengths</h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-panel reveal">
+          <h3 class="panel-title">Technical Skills</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-code">C</span>
+                <div>
+                  <h4>C Programming</h4>
+                  <p>Procedural programming &amp; core logic</p>
+                </div>
+              </div>
+              <span class="skill-tag">Developing</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-code">C++</span>
+                <div>
+                  <h4>C++ Programming</h4>
+                  <p>Structured &amp; object-oriented concepts</p>
+                </div>
+              </div>
+              <span class="skill-tag">Developing</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-code">Java</span>
+                <div>
+                  <h4>Java Programming</h4>
+                  <p>Object-oriented application fundamentals</p>
+                </div>
+              </div>
+              <span class="skill-tag">Developing</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-code">{ }</span>
+                <div>
+                  <h4>Programming Fundamentals</h4>
+                  <p>Syntax, control flow &amp; foundational CS concepts</p>
+                </div>
+              </div>
+              <span class="skill-tag">Core</span>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-code">&lambda;</span>
+                <div>
+                  <h4>Problem-Solving</h4>
+                  <p>Breaking down problems into logical steps</p>
+                </div>
+              </div>
+              <span class="skill-tag">Developing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="strengths-panel reveal">
+          <h3 class="panel-title">Key Strengths</h3>
+          <div class="strengths-grid">
+            <div class="strength-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+              <h4>Quick Learner</h4>
+              <p>Picks up new tools, languages, and workflows rapidly.</p>
+            </div>
+
+            <div class="strength-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              </svg>
+              <h4>Adaptability</h4>
+              <p>Comfortable adjusting to evolving tasks and environments.</p>
+            </div>
+
+            <div class="strength-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"></path>
+              </svg>
+              <h4>Analytical Thinking</h4>
+              <p>Approaches technical challenges methodically and logically.</p>
+            </div>
+
+            <div class="strength-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v18m9-9H3"></path>
+              </svg>
+              <h4>Willingness to Learn</h4>
+              <p>Eager to explore emerging technologies and best practices.</p>
+            </div>
+
+            <div class="strength-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 19V5m0 0-7 7m7-7 7 7"></path>
+              </svg>
+              <h4>Self-Motivated</h4>
+              <p>Proactive and driven to grow through consistent practice.</p>
+            </div>
+
+            <div class="strength-card">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h4>Team Collaboration</h4>
+              <p>Works cooperatively with peers to achieve shared goals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Interests -->
+    <section class="section container" id="interests">
+      <div class="section-header reveal">
+        <span class="section-kicker">04 / Focus Areas</span>
+        <h2>Career Interests</h2>
+      </div>
+
+      <div class="interests-grid">
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h3>Software Development</h3>
+          <p>Building clean, reliable software using foundational programming principles.</p>
+        </article>
+
+        <article class="interest-card reveal">
+          <div class="interest-icon interest-icon-sec" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3>Cybersecurity</h3>
+          <p>Exploring how systems stay resilient, protected, and secure by design.</p>
+        </article>
+
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <path d="M3 9h18M9 21V9"></path>
+            </svg>
+          </div>
+          <h3>Application Development</h3>
+          <p>Creating practical user-facing applications that solve real-world problems.</p>
+        </article>
+
+        <article class="interest-card reveal">
+          <div class="interest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </div>
+          <h3>Software Engineering</h3>
+          <p>Applying structured engineering practices, teamwork, and continuous learning.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="section-header reveal">
+        <span class="section-kicker">05 / Connect</span>
+        <h2>Get in Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info card reveal">
+          <h3>Let&apos;s Connect</h3>
+          <p>
+            I&apos;m open to internships, learning opportunities, collaborative student projects, and
+            conversations around Software Development and Cybersecurity.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-row">
+              <div class="contact-row-label">Email</div>
+              <div class="contact-row-value">
+                <a href="mailto:tvaibhavi761@gmail.com">tvaibhavi761@gmail.com</a>
+                <button
+                  type="button"
+                  class="copy-mini"
+                  data-copy="tvaibhavi761@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-label">Phone</div>
+              <div class="contact-row-value">
+                <a href="tel:9235487371">9235487371</a>
+                <button
+                  type="button"
+                  class="copy-mini"
+                  data-copy="9235487371"
+                  aria-label="Copy phone number"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-label">University</div>
+              <div class="contact-row-value">
+                <span>Galgotias University (B.Tech CSE)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form card reveal" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" name="subject" placeholder="Internship / Collaboration / Hello" required />
+          </div>
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Compose Email</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Vaibhavi Tiwari. Computer Science &amp; Engineering Student.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
